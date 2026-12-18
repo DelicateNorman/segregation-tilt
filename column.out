@@ -1,0 +1,16 @@
+0.0  2 steps   17 residual 3.20e-14 TV 0.0000000 trace 0.0000000 linear-tilt-TV 0.0634340 classical-ref-trace 0.0000000
+0.0  4 steps   63 residual 5.35e-13 TV 0.0000000 trace 0.0000000 linear-tilt-TV 0.0515693 classical-ref-trace 0.0000000
+0.0  6 steps  145 residual 7.05e-13 TV 0.0000000 trace 0.0000000 linear-tilt-TV 0.0448752 classical-ref-trace 0.0000000
+0.0  8 steps  261 residual 8.20e-13 TV 0.0000000 trace 0.0000000 linear-tilt-TV 0.0396959 classical-ref-trace 0.0000000
+0.5  2 steps   23 residual 1.10e-13 TV 0.0104992 trace 0.0447016 linear-tilt-TV 0.0713893 classical-ref-trace 0.0455818
+0.5  4 steps   59 residual 5.95e-13 TV 0.0031531 trace 0.0250961 linear-tilt-TV 0.0522886 classical-ref-trace 0.0259661
+0.5  6 steps  139 residual 7.93e-13 TV 0.0022570 trace 0.0200117 linear-tilt-TV 0.0441205 classical-ref-trace 0.0230641
+0.5  8 steps  252 residual 8.53e-13 TV 0.0017929 trace 0.0195637 linear-tilt-TV 0.0383094 classical-ref-trace 0.0210708
+0.7  2 steps   35 residual 2.37e-13 TV 0.0089468 trace 0.0900130 linear-tilt-TV 0.0665107 classical-ref-trace 0.0910824
+0.7  4 steps   59 residual 5.73e-13 TV 0.0043355 trace 0.0534374 linear-tilt-TV 0.0502548 classical-ref-trace 0.0541527
+0.7  6 steps  134 residual 6.73e-13 TV 0.0030668 trace 0.0451309 linear-tilt-TV 0.0416340 classical-ref-trace 0.0510504
+0.7  8 steps  241 residual 7.99e-13 TV 0.0023394 trace 0.0416388 linear-tilt-TV 0.0360572 classical-ref-trace 0.0453870
+0.9  2 steps   58 residual 4.52e-13 TV 0.0262682 trace 0.1890073 linear-tilt-TV 0.1142837 classical-ref-trace 0.1872413
+0.9  4 steps   98 residual 6.12e-13 TV 0.0422901 trace 0.1265073 linear-tilt-TV 0.1249171 classical-ref-trace 0.1330012
+0.9  6 steps  188 residual 7.88e-13 TV 0.0391206 trace 0.1248280 linear-tilt-TV 0.1094946 classical-ref-trace 0.1198937
+0.9  8 steps  324 residual 9.14e-13 TV 0.0408784 trace 0.1123705 linear-tilt-TV 0.1045394 classical-ref-trace 0.1201350
